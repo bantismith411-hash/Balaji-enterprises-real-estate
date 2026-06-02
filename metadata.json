@@ -1,0 +1,6 @@
+{
+  "name": "Balaji Enterprises Real Estate",
+  "description": "A modern, luxury, high-converting real estate website for Balaji Enterprises Real Estate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
